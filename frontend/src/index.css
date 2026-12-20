@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #050814;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(37, 99, 235, 0.16), transparent 60%),
+      radial-gradient(ellipse 65% 45% at 85% 0%, rgba(56, 189, 248, 0.11), transparent 55%);
+    color: #f1f5f9;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  /* Custom slim dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #060a17;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #172546;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+  }
+}
+
+@layer components {
+  .cric-card {
+    @apply rounded-2xl border border-sky-400/15 bg-navy-900/85 backdrop-blur-md shadow-card-subtle transition-colors duration-200;
+  }
+
+  .cric-card-glow {
+    @apply cric-card hover:border-sky-400/35 hover:shadow-blue-glow;
+  }
+
+  .cric-panel {
+    @apply rounded-xl border border-sky-400/10 bg-navy-950/75;
+  }
+
+  .cric-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-sky-400/20 bg-navy-800/80 px-2.5 py-1 text-xs font-medium text-sky-200;
+  }
+
+  .cric-input {
+    @apply rounded-xl border border-sky-400/20 bg-navy-950/90 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-electric-400 focus:outline-none focus:ring-2 focus:ring-electric-400/20;
+  }
+
+  .cric-select {
+    @apply rounded-xl border border-sky-400/20 bg-navy-950/90 px-3 py-1.5 text-xs font-medium text-slate-200 focus:border-electric-400 focus:outline-none focus:ring-2 focus:ring-electric-400/20;
+  }
+
+  .tabular-nums-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

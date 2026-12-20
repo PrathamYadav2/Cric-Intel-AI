@@ -1,0 +1,345 @@
+{
+  "metadata": {
+    "model_id": "test_fc_male_outcome_3class_v1",
+    "model_name": "Test_FC (male) 3-Class Match Outcome & Draw Predictor",
+    "model_version": "1.0.0",
+    "task_type": "test_outcome_3class",
+    "format_group": "Test_FC",
+    "gender": "male",
+    "supported_formats": [
+      "Test",
+      "First-Class"
+    ],
+    "supported_competitions": "Men's Test, World Test Championship, First-Class",
+    "training_date_utc": "2026-12-07T14:21:00.570874+00:00",
+    "dataset_provenance": {
+      "dataset_version": "universal-sha256:943d58dc+a1cf4dee",
+      "pipeline_version": "0.3.0-universal",
+      "generated_at_utc": "2026-12-07T13:54:11.300340+00:00"
+    },
+    "feature_list": [
+      "innings_number",
+      "is_team1_batting",
+      "team1_lead",
+      "current_runs",
+      "balls_completed",
+      "match_balls_elapsed",
+      "wickets_lost",
+      "wickets_in_hand",
+      "current_run_rate",
+      "venue_hist_draw_rate",
+      "venue_hist_inn1_avg",
+      "team1_hist_win_rate",
+      "team2_hist_win_rate",
+      "team1_recent5_win_rate",
+      "team2_recent5_win_rate",
+      "h2h_team1_win_rate",
+      "is_international",
+      "is_modern_era"
+    ],
+    "train_period": "2001-12-19 to 2023-12-26 (2373 matches)",
+    "val_period": "2024-01-03 to 2024-12-27 (236 matches)",
+    "test_period": "2025-01-03 to 2026-10-31 (530 matches)",
+    "evaluation_metrics": {
+      "l2_reg": 25.0,
+      "temperature": 1.0,
+      "val": {
+        "n_samples": 7196,
+        "brier_score": 0.52669,
+        "log_loss": 0.87554,
+        "accuracy": 0.5735,
+        "per_class": {
+          "team1_win": {
+            "base_rate": 0.3213,
+            "brier": 0.18011,
+            "auc": 0.7457,
+            "ece": 0.03758
+          },
+          "team2_win": {
+            "base_rate": 0.3446,
+            "brier": 0.17452,
+            "auc": 0.7921,
+            "ece": 0.03549
+          },
+          "draw": {
+            "base_rate": 0.3341,
+            "brier": 0.17206,
+            "auc": 0.795,
+            "ece": 0.06371
+          }
+        }
+      },
+      "test": {
+        "n_samples": 15963,
+        "brier_score": 0.55233,
+        "log_loss": 0.92233,
+        "accuracy": 0.5627,
+        "per_class": {
+          "team1_win": {
+            "base_rate": 0.3173,
+            "brier": 0.19066,
+            "auc": 0.7042,
+            "ece": 0.02991
+          },
+          "team2_win": {
+            "base_rate": 0.2744,
+            "brier": 0.16456,
+            "auc": 0.7606,
+            "ece": 0.02853
+          },
+          "draw": {
+            "base_rate": 0.4083,
+            "brier": 0.19711,
+            "auc": 0.7512,
+            "ece": 0.01761
+          }
+        }
+      }
+    },
+    "baseline_metrics": {
+      "val": {
+        "n_samples": 7196,
+        "brier_score": 0.66839,
+        "log_loss": 1.10115,
+        "accuracy": 0.3213,
+        "per_class": {
+          "team1_win": {
+            "base_rate": 0.3213,
+            "brier": 0.21939,
+            "auc": 0.5,
+            "ece": 0.03641
+          },
+          "team2_win": {
+            "base_rate": 0.3446,
+            "brier": 0.22629,
+            "auc": 0.5,
+            "ece": 0.02062
+          },
+          "draw": {
+            "base_rate": 0.3341,
+            "brier": 0.22272,
+            "auc": 0.5,
+            "ece": 0.01579
+          }
+        }
+      },
+      "test": {
+        "n_samples": 15963,
+        "brier_score": 0.66951,
+        "log_loss": 1.10287,
+        "accuracy": 0.3173,
+        "per_class": {
+          "team1_win": {
+            "base_rate": 0.3173,
+            "brier": 0.21825,
+            "auc": 0.5,
+            "ece": 0.0404
+          },
+          "team2_win": {
+            "base_rate": 0.2744,
+            "brier": 0.20158,
+            "auc": 0.5,
+            "ece": 0.04957
+          },
+          "draw": {
+            "base_rate": 0.4083,
+            "brier": 0.24968,
+            "auc": 0.5,
+            "ece": 0.08998
+          }
+        }
+      }
+    },
+    "status": "approved",
+    "is_active": true,
+    "limitations": "3-class Test/First-Class outcome model (team1_win, team2_win, draw) uses innings, lead/trail, wickets, and balls elapsed; weather/rain time lost and day-5 pitch wear are unobserved.",
+    "artifact_path": "data/models/test_fc_male_outcome_3class_v1.json"
+  },
+  "artifact": {
+    "model_class": "MultinomialSoftmaxClassifier",
+    "feature_names": [
+      "innings_number",
+      "is_team1_batting",
+      "team1_lead",
+      "current_runs",
+      "balls_completed",
+      "match_balls_elapsed",
+      "wickets_lost",
+      "wickets_in_hand",
+      "current_run_rate",
+      "venue_hist_draw_rate",
+      "venue_hist_inn1_avg",
+      "team1_hist_win_rate",
+      "team2_hist_win_rate",
+      "team1_recent5_win_rate",
+      "team2_recent5_win_rate",
+      "h2h_team1_win_rate",
+      "is_international",
+      "is_modern_era"
+    ],
+    "class_names": [
+      "team1_win",
+      "team2_win",
+      "draw"
+    ],
+    "l2_reg": 25.0,
+    "medians": [
+      2.0,
+      1.0,
+      152.0,
+      126.0,
+      240.0,
+      912.0,
+      3.0,
+      7.0,
+      3.088888888888889,
+      0.2965880721220527,
+      327.37266666666665,
+      0.5121951219512195,
+      0.5034246575342466,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "means": [
+      2.2165231514901516,
+      0.5323682582241931,
+      154.3517582757554,
+      150.11346292667835,
+      284.27618077756006,
+      955.0858126224606,
+      3.391177683819738,
+      6.6088223161802615,
+      3.136097300292355,
+      0.30098807944387557,
+      332.2767496189912,
+      0.5064369006485921,
+      0.49808423477822455,
+      0.5028814216596198,
+      0.49782988540884027,
+      0.5049318901747406,
+      0.3650742497679695,
+      0.06784314736516449
+    ],
+    "stds": [
+      1.0336958594477306,
+      0.4989511958694276,
+      165.10982307741347,
+      123.9554310737936,
+      220.80568606373623,
+      603.4307201815291,
+      2.649036343585936,
+      2.649036343585936,
+      0.7399038223372041,
+      0.11116643530080904,
+      31.84103114246281,
+      0.09014971576512153,
+      0.09078568600996231,
+      0.13330858278126284,
+      0.1343438897072327,
+      0.09848680994910593,
+      0.4814509756188305,
+      0.2514765490473278
+    ],
+    "weights": [
+      [
+        0.7817125402207996,
+        0.5003418970241131,
+        -1.2820544372449123
+      ],
+      [
+        0.14028684604269392,
+        -0.1452954866185696,
+        0.005008640575875459
+      ],
+      [
+        0.5581642144027926,
+        -0.6676309197203892,
+        0.10946670531759796
+      ],
+      [
+        -0.05650281108008008,
+        0.017987919099033776,
+        0.03851489198104591
+      ],
+      [
+        -0.021869068523643922,
+        -0.006405546533314847,
+        0.0282746150569588
+      ],
+      [
+        -0.750913341801449,
+        -0.5448029638582167,
+        1.2957163056596654
+      ],
+      [
+        0.13186549887593715,
+        0.08861941506787269,
+        -0.22048491394380973
+      ],
+      [
+        -0.13186549887593718,
+        -0.08861941506787283,
+        0.22048491394380998
+      ],
+      [
+        -0.0307885814822121,
+        0.06339088694007672,
+        -0.03260230545786457
+      ],
+      [
+        0.02163678331833313,
+        -0.10991893166863474,
+        0.08828214835030143
+      ],
+      [
+        0.00059636896047778,
+        -0.015250990297010604,
+        0.014654621336532997
+      ],
+      [
+        0.17448896586958065,
+        -0.21263922089560577,
+        0.038150255026025474
+      ],
+      [
+        -0.1020664984418979,
+        0.17253725282566373,
+        -0.07047075438376595
+      ],
+      [
+        0.0576416644682736,
+        -0.07594695140037586,
+        0.018305286932102767
+      ],
+      [
+        -0.06298701420999353,
+        0.03980816189342768,
+        0.023178852316565683
+      ],
+      [
+        0.0591429543006312,
+        0.01480141089734809,
+        -0.07394436519797955
+      ],
+      [
+        0.237091897466405,
+        0.09924484515687751,
+        -0.336336742623281
+      ],
+      [
+        -0.045642192971101773,
+        -0.025034674086115295,
+        0.07067686705721717
+      ]
+    ],
+    "bias": [
+      0.09093513274207113,
+      -0.06317258081241364,
+      -0.02776255192949445
+    ],
+    "temperature": 1.0
+  }
+}

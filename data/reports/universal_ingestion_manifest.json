@@ -1,0 +1,84 @@
+{
+  "pipeline_version": "0.3.0-universal",
+  "generated_at_utc": "2026-12-07T13:54:11.300340+00:00",
+  "batch_size": 200,
+  "include_domestic": true,
+  "source_files": {
+    "all_male_json_zip": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\all_male_json.zip",
+    "all_female_json_zip": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\all_female_json.zip",
+    "people_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\people.csv",
+    "names_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\names.csv",
+    "venues_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\venues.csv",
+    "venue_names_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\venue_names.csv"
+  },
+  "source_hashes_sha256": {
+    "all_male_json_zip": "943d58dc08779995201a9d76b8635ea5150490e69b2173dbfc7eb76067b28d82",
+    "all_female_json_zip": "a1cf4deeaed8dcfd5717f189a3647b11ba6ef3e55e13d520b12a4f96806d219a",
+    "people_csv": "3926fec53340ed8539ba98b420f907ab5e8aced21e8a61138d313adc1ed8a42b",
+    "names_csv": "cde5292c15be1cf03e0b366875b5aa2e23c29283ca9d368bb0f768ea85761fb1",
+    "venues_csv": "e0d4ec19b3789c16d99a24ec743ab7e4a1f839bb7f62a7c9678a13e30de8066e",
+    "venue_names_csv": "01e3b9d059f86ba6ee086cdb08d612b96a45f301912e3302e2edb6f79fa11cfd"
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0"
+  },
+  "row_counts": {
+    "matches": 23241,
+    "teams": 527,
+    "match_teams": 46482,
+    "players": 18698,
+    "player_aliases": 22920,
+    "venues": 591,
+    "innings": 51428,
+    "deliveries": 11739488
+  },
+  "format_counts": {
+    "First-Class": 2242,
+    "Hundred": 389,
+    "List-A": 2094,
+    "ODI": 3237,
+    "T20": 8187,
+    "T20I": 6169,
+    "Test": 923
+  },
+  "gender_counts": {
+    "female": 4714,
+    "male": 18527
+  },
+  "competition_tier_counts": {
+    "domestic": 7350,
+    "international": 10852,
+    "major_franchise": 5039
+  },
+  "delivery_partition_counts": {
+    "ODI_LA/female": 512271,
+    "ODI_LA/male": 2278918,
+    "T20/female": 840627,
+    "T20/male": 2517554,
+    "Test_FC/female": 46751,
+    "Test_FC/male": 5543367
+  },
+  "reconciliation_summary": {
+    "active_players_count": 15318,
+    "ipl_players_count": 964,
+    "male_players_count": 11530,
+    "female_players_count": 4517,
+    "international_players_count": 10525,
+    "unmatched_players": 0,
+    "active_venues_count": 543,
+    "ipl_venues_count": 36,
+    "duplicates_skipped": 0,
+    "domestic_skipped": 0,
+    "total_delivery_runs": 9481460,
+    "total_penalty_runs": 164,
+    "total_innings_runs": 9481624,
+    "total_extras": 565675,
+    "total_wickets": 358978,
+    "super_over_innings": 228,
+    "dl_matches": 1027
+  }
+}

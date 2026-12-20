@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "model_id": "test_fc_male_score_inn1_v1",
+    "model_name": "Test_FC (male) 1st-Innings Score Ridge Predictor",
+    "model_version": "1.0.0",
+    "task_type": "score_inn1",
+    "format_group": "Test_FC",
+    "gender": "male",
+    "supported_formats": [
+      "Test",
+      "First-Class"
+    ],
+    "supported_competitions": "Men's Test, World Test Championship, First-Class",
+    "training_date_utc": "2026-12-07T14:20:49.108117+00:00",
+    "dataset_provenance": {
+      "dataset_version": "universal-sha256:943d58dc+a1cf4dee",
+      "pipeline_version": "0.3.0-universal",
+      "generated_at_utc": "2026-12-07T13:54:11.300340+00:00"
+    },
+    "feature_list": [
+      "current_runs",
+      "balls_completed",
+      "wickets_lost",
+      "wickets_in_hand",
+      "current_run_rate",
+      "recent_5ov_run_rate",
+      "venue_hist_inn1_avg",
+      "batting_team_hist_rr",
+      "bowling_team_hist_econ",
+      "batting_team_hist_win_rate",
+      "bowling_team_hist_win_rate",
+      "is_international",
+      "is_modern_era"
+    ],
+    "train_period": "2001-12-19 to 2023-12-26 (2353 matches)",
+    "val_period": "2024-01-03 to 2024-12-27 (237 matches)",
+    "test_period": "2025-01-03 to 2026-10-31 (529 matches)",
+    "evaluation_metrics": {
+      "alpha": 10.0,
+      "val": {
+        "n_samples": 2214,
+        "mae": 68.036,
+        "rmse": 90.699,
+        "r2": 0.556,
+        "within_10_pct": 11.83,
+        "within_15_pct": 17.12,
+        "interval_50_coverage": 50.41
+      },
+      "test": {
+        "n_samples": 5054,
+        "mae": 70.157,
+        "rmse": 93.855,
+        "r2": 0.5281,
+        "within_10_pct": 12.7,
+        "within_15_pct": 17.33,
+        "interval_50_coverage": 48.0,
+        "stratified": {
+          "international": {
+            "n_samples": 610,
+            "mae": 79.742,
+            "rmse": 101.235,
+            "r2": 0.5227,
+            "within_10_pct": 10.16,
+            "within_15_pct": 14.43
+          },
+          "stage_early": {
+            "n_samples": 3088,
+            "mae": 86.112,
+            "rmse": 108.942,
+            "r2": 0.3178,
+            "within_10_pct": 7.67,
+            "within_15_pct": 10.56
+          },
+          "stage_middle": {
+            "n_samples": 1554,
+            "mae": 48.258,
+            "rmse": 66.87,
+            "r2": 0.6645,
+            "within_10_pct": 18.4,
+            "within_15_pct": 25.74
+          },
+          "stage_late": {
+            "n_samples": 412,
+            "mae": 33.17,
+            "rmse": 47.288,
+            "r2": 0.7755,
+            "within_10_pct": 28.88,
+            "within_15_pct": 36.41
+          }
+        }
+      }
+    },
+    "baseline_metrics": {
+      "val": {
+        "n_samples": 2214,
+        "mae": 102.104,
+        "rmse": 129.233,
+        "r2": 0.0985,
+        "within_10_pct": 8.9,
+        "within_15_pct": 13.1
+      },
+      "test": {
+        "n_samples": 5054,
+        "mae": 99.399,
+        "rmse": 125.83,
+        "r2": 0.1517,
+        "within_10_pct": 8.47,
+        "within_15_pct": 10.96
+      }
+    },
+    "status": "approved",
+    "is_active": true,
+    "limitations": "Predicts remaining runs from scoreboard state and causal team/venue priors; excludes unobserved pitch, weather/dew, and pre-match lineups.",
+    "artifact_path": "data/models/test_fc_male_score_inn1_v1.json"
+  },
+  "artifact": {
+    "model_class": "StandardizedRidgeRegressor",
+    "feature_names": [
+      "current_runs",
+      "balls_completed",
+      "wickets_lost",
+      "wickets_in_hand",
+      "current_run_rate",
+      "recent_5ov_run_rate",
+      "venue_hist_inn1_avg",
+      "batting_team_hist_rr",
+      "bowling_team_hist_econ",
+      "batting_team_hist_win_rate",
+      "bowling_team_hist_win_rate",
+      "is_international",
+      "is_modern_era"
+    ],
+    "alpha": 10.0,
+    "medians": [
+      143.0,
+      300.0,
+      3.0,
+      7.0,
+      3.1285714285714286,
+      3.2,
+      327.74640804597703,
+      3.3251988500640226,
+      3.324059843551746,
+      0.5144927536231884,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "means": [
+      168.49968683452337,
+      312.16789845087476,
+      3.527955238214539,
+      6.472044761785461,
+      3.157759699178592,
+      3.377963008013509,
+      332.2973705603362,
+      3.33609698433337,
+      3.3337317177947074,
+      0.508702229163019,
+      0.4951242956865756,
+      0.36911770846381897,
+      0.06668336882542068
+    ],
+    "stds": [
+      134.1878846143988,
+      230.45547798275794,
+      2.650084151293369,
+      2.650084151293369,
+      0.6683600690409356,
+      1.5023708246338467,
+      31.805006165428537,
+      0.14489772480661553,
+      0.14030692398871128,
+      0.08954699787522434,
+      0.09350334145251926,
+      0.48256587712170257,
+      0.24947283849652566
+    ],
+    "weights": [
+      -38.55112783279094,
+      17.308888561688143,
+      -42.8563721318922,
+      42.8563721318811,
+      14.506628590718622,
+      -1.8142042553478417,
+      1.664878820839867,
+      1.6529285656614356,
+      4.240006728485926,
+      6.842789114241899,
+      -4.404781449293882,
+      7.257930695385426,
+      -1.949645139715858
+    ],
+    "intercept": 192.26151405069106,
+    "residual_q25": -49.99937957315967,
+    "residual_q75": 53.05656873501454
+  }
+}

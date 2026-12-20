@@ -1,0 +1,46 @@
+{
+  "pipeline_version": "0.2.0-phase2",
+  "generated_at_utc": "2026-12-03T15:43:38.694457+00:00",
+  "batch_size": 100,
+  "source_files": {
+    "ipl_json_zip": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\ipl_json.zip",
+    "people_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\people.csv",
+    "names_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\names.csv",
+    "venues_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\venues.csv",
+    "venue_names_csv": "C:\\Users\\pratham\\Downloads\\CRIC INTEL\\venue_names.csv"
+  },
+  "source_hashes_sha256": {
+    "ipl_json_zip": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495",
+    "people_csv": "3926fec53340ed8539ba98b420f907ab5e8aced21e8a61138d313adc1ed8a42b",
+    "names_csv": "cde5292c15be1cf03e0b366875b5aa2e23c29283ca9d368bb0f768ea85761fb1",
+    "venues_csv": "e0d4ec19b3789c16d99a24ec743ab7e4a1f839bb7f62a7c9678a13e30de8066e",
+    "venue_names_csv": "01e3b9d059f86ba6ee086cdb08d612b96a45f301912e3302e2edb6f79fa11cfd"
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0"
+  },
+  "row_counts": {
+    "matches": 1243,
+    "teams": 15,
+    "match_teams": 2486,
+    "players": 18698,
+    "player_aliases": 8518,
+    "venues": 591,
+    "innings": 2514,
+    "deliveries": 295732
+  },
+  "reconciliation_summary": {
+    "ipl_players_count": 964,
+    "unmatched_ipl_players": 0,
+    "ipl_venues_count": 36,
+    "total_runs": 401738,
+    "total_extras": 20209,
+    "total_wickets": 14705,
+    "super_over_innings": 34,
+    "dl_matches": 23
+  }
+}
